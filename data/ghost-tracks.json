@@ -1,5 +1,52 @@
 [
   {
+    "slug": "mccormick-field-raceway",
+    "name": "McCormick Field Raceway",
+    "place": "Asheville, North Carolina",
+    "state": "NC",
+    "era": "One Cup race, July 1958",
+    "body": "For a few seasons in the 1950s, Asheville's minor-league ballpark had a quarter-mile racetrack shoehorned around the field. Curtis Turner won NASCAR convertible races there in 1956 and 1957, and the top series came exactly once, July 12, 1958, when Jim Paschal beat Cotton Owens by a car length. Baseball took the park back in 1959. The ballpark still hosts baseball. The racetrack is gone.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/McCormick_Field_Raceway",
+      "https://www.motorsportmagazine.com/database/races/1958-asheville-nascar",
+      "https://bench-racing.blogspot.com/2015/07/july-12-1958-paschal-pockets-cash-in.html",
+      "https://fantasynascarracin.yolasite.com/McCormick-Field.php",
+      "https://en.wikipedia.org/wiki/McCormick_Field"
+    ],
+    "first": "2026-11-30",
+    "note": "Sources disagree on the build year (Wikipedia 1956; Fantasy NASCAR Racin 'around 1957'), so the copy says 'a few seasons in the 1950s.' The July 12, 1958 date is from Motor Sport and the bench-racing post; Paschal over Owens by a car length is from the bench-racing post and Fantasy NASCAR Racin. The ballpark was renamed HomeTrust Park in April 2026 per Wikipedia; the copy does not name it."
+  },
+  {
+    "slug": "valdosta-75-speedway",
+    "name": "Valdosta 75 Speedway",
+    "place": "Valdosta, Georgia",
+    "state": "GA",
+    "era": "Three Grand National races, 1962–1965",
+    "body": "Valdosta 75 Speedway was a half-mile of south Georgia dirt just off I-75, and NASCAR's top series raced there three times. Ned Jarrett won the first in 1962, Buck Baker took 1964, and in 1965 a young Cale Yarborough won there for the first of his 83 Cup victories. Plenty of legends started on dirt you can't find on a map anymore.",
+    "sources": [
+      "https://www.nascarhall.com/blog/georgias-deep-nascar-roots",
+      "https://www.motorsportmagazine.com/database/circuits/valdosta/",
+      "https://fantasynascarracin.yolasite.com/Valdosta-75.php"
+    ],
+    "first": "2026-11-26",
+    "note": "The three Grand National races and their winners (Jarrett 1962, Baker 1964, Yarborough 1965, his first of 83 Cup wins) come from the NASCAR Hall of Fame; Motor Sport's database gives a half-mile dirt oval, also called I-75 Speedway, run from 1962 to about 1967. Sources disagree on when the track closed (1967 vs. 1968), and what stands on the site today was not confirmed, so neither is stated."
+  },
+  {
+    "slug": "morristown-speedway",
+    "name": "Morristown Speedway",
+    "place": "Morristown, New Jersey",
+    "state": "NJ",
+    "era": "Five Grand National races, 1951–1955",
+    "body": "Morristown Speedway was a half-mile of New Jersey dirt, founded by a local florist named Joe Soranno, and NASCAR's top series raced there five times between 1951 and 1955. Development took the ground, and three ice arenas sit on the site now. Stock car racing grew up in the Northeast too, and tracks like this are the proof.",
+    "sources": [
+      "https://www.nascarhall.com/blog/artifact-morristown-program",
+      "https://www.motorsportmagazine.com/database/races/1951-morristown-nascar",
+      "https://www.motorsportmagazine.com/database/races/1955-morristown-nascar"
+    ],
+    "first": "2026-11-23",
+    "note": "The five premier-series races from 1951 to 1955, the florist founder and the ice arenas come from the NASCAR Hall of Fame; Motor Sport's database confirms the Aug. 24, 1951 and July 15, 1955 races on a half-mile dirt oval. Race winners and the year the track closed were not confirmed, so neither is stated."
+  },
+  {
     "slug": "bay-meadows",
     "name": "Bay Meadows",
     "place": "San Mateo, California",
