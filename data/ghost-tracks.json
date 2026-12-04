@@ -1,5 +1,20 @@
 [
   {
+    "slug": "golden-gate-speedway",
+    "name": "Golden Gate Speedway",
+    "place": "Tampa, Florida",
+    "state": "FL",
+    "era": "One Cup race, November 1962",
+    "body": "Golden Gate Speedway was a third-of-a-mile oval on the edge of Tampa, and on November 11, 1962, NASCAR's top series came to town. Rex White led the first 41 laps, then Richard Petty took over, led 158 of the 200 and beat his own Petty Enterprises teammate to the line by a car length. The track kept the local short-track crowd busy for years before it closed for good in 1984.",
+    "sources": [
+      "https://www.racing-reference.info/race-results/1963-02/W",
+      "https://fantasynascarracin.yolasite.com/Golden-Gate-Speedway.php",
+      "https://www.motorsportmagazine.com/database/circuits/golden-gate-speedway/"
+    ],
+    "first": "2026-12-03",
+    "note": "The November 11, 1962 race counted toward the 1963 season (race 2). Sources disagree on the surface (Racing-Reference and Fantasy NASCAR Racin say paved, Motor Sport says dirt) and the length (Racing-Reference lists 0.300 mile, but its own time and speed fit the one-third mile the other two give), so the copy gives only the length. The runner-up was Jim Paschal in the other Petty Enterprises Plymouth. Closing in 1984 is from Motor Sport and Fantasy NASCAR Racin; the latter also reports a closure in 1978 and a reopening in 1981, which the copy does not address."
+  },
+  {
     "slug": "mccormick-field-raceway",
     "name": "McCormick Field Raceway",
     "place": "Asheville, North Carolina",
