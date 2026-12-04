@@ -316,7 +316,10 @@
       "https://www.crainsdetroit.com/real-estate/amazon-fulfillment-center-opens-detroit-fairgrounds-site/"
     ],
     "first": "2026-09-24",
-    "note": "Built in 1899 as a horse track at Woodward Avenue and what is now 8 Mile Road, on land donated by J.L. Hudson; AAA and USAC Indy cars also raced there between 1928 and 1957. The 1952 Motor City 250 finished Tim Flock, Buddy Shuman, Herb Thomas, all in Hudson Hornets. Crowd figures (about 16,000 in 1951, 26,000 in 1952) are the Detroit News and organizers' numbers. Grandstand demolished 2001; an Amazon fulfillment center opened on the site in 2023."
+    "note": "Built in 1899 as a horse track at Woodward Avenue and what is now 8 Mile Road, on land donated by J.L. Hudson; AAA and USAC Indy cars also raced there between 1928 and 1957. The 1952 Motor City 250 finished Tim Flock, Buddy Shuman, Herb Thomas, all in Hudson Hornets. Crowd figures (about 16,000 in 1951, 26,000 in 1952) are the Detroit News and organizers' numbers. Grandstand demolished 2001; an Amazon fulfillment center opened on the site in 2023.",
+    "image": "/images/ghost-tracks-michigan-state-fairgrounds-speedway.jpg",
+    "alt": "A deep rut dried hard into gray-brown dirt, a rusted bolt and washer lying in the bottom of it.",
+    "caption": "The Southeast Turn"
   },
   {
     "slug": "birmingham-international-raceway",
@@ -331,7 +334,10 @@
       "https://www.na-motorsports.com/Tracks/AL/Birmingham.html"
     ],
     "first": "2026-09-21",
-    "note": "Known over the years as Fairgrounds Raceway, Birmingham Super Speedway, Birmingham Super Raceway and Birmingham International Speedway; the Five Points West site held a one-mile dirt oval, then a half-mile from 1932, a quarter-mile from 1958, and the five-eighths-mile configuration from June 1962. Last race October 26, 2008; grandstand demolition began January 30, 2009."
+    "note": "Known over the years as Fairgrounds Raceway, Birmingham Super Speedway, Birmingham Super Raceway and Birmingham International Speedway; the Five Points West site held a one-mile dirt oval, then a half-mile from 1932, a quarter-mile from 1958, and the five-eighths-mile configuration from June 1962. Last race October 26, 2008; grandstand demolition began January 30, 2009.",
+    "image": "/images/ghost-tracks-birmingham-international-raceway.jpg",
+    "alt": "An old metal folding chair, green paint chipped to rust, standing alone in tall dry grass.",
+    "caption": "A Hundred and Two Years"
   },
   {
     "slug": "greenville-pickens-speedway",
@@ -347,7 +353,10 @@
       "https://greenvillejournal.com/community/get-your-motor-running-greenville-pickens-speedway-still-brings-the-thrills/"
     ],
     "first": "2026-09-17",
-    "note": "The often-repeated detail that the track opened in 1940 and reopened on July 4, 1946, in a race promoted by Bill France Sr. appears only on fan wikis and is left out here. WBTV reports twenty-eight Cup races and a last Cup race in the summer of 1971; Pickens County Council voted 4-2 on May 4, 2026, to create a track preservation committee."
+    "note": "The often-repeated detail that the track opened in 1940 and reopened on July 4, 1946, in a race promoted by Bill France Sr. appears only on fan wikis and is left out here. WBTV reports twenty-eight Cup races and a last Cup race in the summer of 1971; Pickens County Council voted 4-2 on May 4, 2026, to create a track preservation committee.",
+    "image": "/images/ghost-tracks-greenville-pickens-speedway.jpg",
+    "alt": "A small 1970s portable television with a dark blank screen and bent antenna, sitting in tall weeds.",
+    "caption": "Live from Easley"
   },
   {
     "slug": "beltsville-speedway",
@@ -362,7 +371,10 @@
       "https://frcs.pro/nascar/tracks/beltsville-speedway"
     ],
     "first": "2026-09-10",
-    "note": "Named for Beltsville and known by that name, but the 9200 Powder Mill Road site sits in the South Laurel area of Prince George's County; Capitol Technology University bought the 52-acre property in the early 1980s."
+    "note": "Named for Beltsville and known by that name, but the 9200 Powder Mill Road site sits in the South Laurel area of Prince George's County; Capitol Technology University bought the 52-acre property in the early 1980s.",
+    "image": "/images/ghost-tracks-beltsville-speedway.jpg",
+    "alt": "A rusted old car muffler lying in fallen oak leaves at the foot of a weathered wooden board wall.",
+    "caption": "Mufflers Required"
   },
   {
     "slug": "texas-world-speedway",
@@ -396,7 +408,10 @@
       "https://www.nbcchicago.com/nascar-chicago-street-race/nascar-roots-in-chicago-date-back-to-1954-including-races-at-soldier-field/3171811/"
     ],
     "first": "2026-09-07",
-    "note": null
+    "note": null,
+    "image": "/images/ghost-tracks-soldier-field.jpg",
+    "alt": "A pair of old binoculars with a cracked leather strap on a weathered concrete step, lake water behind.",
+    "caption": "On the Lakefront"
   },
   {
     "slug": "augusta-international-raceway",
@@ -411,7 +426,10 @@
       "https://en.wikipedia.org/wiki/Fireball_Roberts"
     ],
     "first": "2026-09-03",
-    "note": "single-sourced line dropped from the social version"
+    "note": "single-sourced line dropped from the social version",
+    "image": "/images/ghost-tracks-augusta-international-raceway.jpg",
+    "alt": "A fallen pine branch lying half in the still water at the edge of a shaded lake, pollen on the surface.",
+    "caption": "Pine Woods and Lakes"
   },
   {
     "slug": "piedmont-interstate-fairgrounds",
