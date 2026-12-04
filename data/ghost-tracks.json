@@ -12,7 +12,10 @@
       "https://www.motorsportmagazine.com/database/circuits/golden-gate-speedway/"
     ],
     "first": "2026-12-03",
-    "note": "The November 11, 1962 race counted toward the 1963 season (race 2). Sources disagree on the surface (Racing-Reference and Fantasy NASCAR Racin say paved, Motor Sport says dirt) and the length (Racing-Reference lists 0.300 mile, but its own time and speed fit the one-third mile the other two give), so the copy gives only the length. The runner-up was Jim Paschal in the other Petty Enterprises Plymouth. Closing in 1984 is from Motor Sport and Fantasy NASCAR Racin; the latter also reports a closure in 1978 and a reopening in 1981, which the copy does not address."
+    "note": "The November 11, 1962 race counted toward the 1963 season (race 2). Sources disagree on the surface (Racing-Reference and Fantasy NASCAR Racin say paved, Motor Sport says dirt) and the length (Racing-Reference lists 0.300 mile, but its own time and speed fit the one-third mile the other two give), so the copy gives only the length. The runner-up was Jim Paschal in the other Petty Enterprises Plymouth. Closing in 1984 is from Motor Sport and Fantasy NASCAR Racin; the latter also reports a closure in 1978 and a reopening in 1981, which the copy does not address.",
+    "image": "/images/ghost-tracks-golden-gate-speedway.jpg",
+    "alt": "A clear glass soda bottle with no label, beaded with condensation, and its cap beside it on a sun-cracked concrete step at the edge of the grass.",
+    "caption": "Cold Drink, Hot Night"
   },
   {
     "slug": "mccormick-field-raceway",
@@ -219,7 +222,10 @@
       "https://www.racing-reference.info/tracks/Hamburg_Speedway/"
     ],
     "first": "2026-10-26",
-    "note": "Two Grand National races, 1949 (Jack White) and 1950 (Dick Linder), agree on Wikipedia and Racing-Reference (dates read from Racing-Reference race IDs). The 1946-1997 racing span is Wikipedia only (it cites The Third Turn, which could not be fetched). No source states why racing ended or what became of the oval itself, so no closure reason is given."
+    "note": "Two Grand National races, 1949 (Jack White) and 1950 (Dick Linder), agree on Wikipedia and Racing-Reference (dates read from Racing-Reference race IDs). The 1946-1997 racing span is Wikipedia only (it cites The Third Turn, which could not be fetched). No source states why racing ended or what became of the oval itself, so no closure reason is given.",
+    "image": "/images/ghost-tracks-hamburg-speedway.jpg",
+    "alt": "A chipped white enamel cup and a dry corn husk resting on a straw hay bale in low autumn light.",
+    "caption": "County Fair Ground"
   },
   {
     "slug": "dog-track-speedway",
@@ -234,7 +240,10 @@
       "https://www.jayski.com/race-results/1966-nascar-grand-national-series/100-miles-at-dog-track-speedway/"
     ],
     "first": "2026-10-08",
-    "note": "Seven Grand National races and the winners agree on Wikipedia and Racing-Reference: Ned Jarrett (Sep 11 1962, Sep 24 1963, Aug 13 1964, Nov 7 1965), Jimmy Pardue (Jul 11 1963), Dick Hutcherson (Aug 24 1965), David Pearson (May 29 1966). The dirt-to-paved change in 1964 is Wikipedia only. Wikipedia gives a closing date of later in 1966 and says declining attendance, poor revenues and larger tracks nearby, but no second source was found, so no closure reason is stated. Wikipedia's page conflicts with itself on which 1965 race was the Tidewater 300 and on the championship clincher, so neither is used."
+    "note": "Seven Grand National races and the winners agree on Wikipedia and Racing-Reference: Ned Jarrett (Sep 11 1962, Sep 24 1963, Aug 13 1964, Nov 7 1965), Jimmy Pardue (Jul 11 1963), Dick Hutcherson (Aug 24 1965), David Pearson (May 29 1966). The dirt-to-paved change in 1964 is Wikipedia only. Wikipedia gives a closing date of later in 1966 and says declining attendance, poor revenues and larger tracks nearby, but no second source was found, so no closure reason is stated. Wikipedia's page conflicts with itself on which 1965 race was the Tidewater 300 and on the championship clincher, so neither is used.",
+    "image": "/images/ghost-tracks-dog-track-speedway.jpg",
+    "alt": "An old worn leather collar with a tarnished brass buckle lying coiled in dry sandy dirt beside a clump of wiregrass.",
+    "caption": "Off NC 168"
   },
   {
     "slug": "wilson-speedway",
@@ -251,7 +260,10 @@
       "https://bleacherreport.com/articles/27976-nascar-history-the-good-old-days-pennsylvania-style"
     ],
     "first": "2026-10-05",
-    "note": "Half-mile dirt oval on the Wilson County fairgrounds; opened 1934 (horse racing first), local racing until 1989. The twelve Cup winners: Fonty Flock (1951, 1953), Herb Thomas (1952, 1953, 1956), Buck Baker (1954, 1956), Ralph Moody (1957), Lee Petty (1958), Junior Johnson (1959 twice), Joe Weatherly (1960). Race count and winners agree on Wikipedia and Racing-Reference. The Zervakis disqualification is on both Wikipedia and Racing-Reference. No source gives a reason for the 1989 closing. The abandoned-site status traces to a 2012 book via Wikipedia and is not independently confirmed. A 1959 grandstand fire is reported with conflicting timing and left out."
+    "note": "Half-mile dirt oval on the Wilson County fairgrounds; opened 1934 (horse racing first), local racing until 1989. The twelve Cup winners: Fonty Flock (1951, 1953), Herb Thomas (1952, 1953, 1956), Buck Baker (1954, 1956), Ralph Moody (1957), Lee Petty (1958), Junior Johnson (1959 twice), Joe Weatherly (1960). Race count and winners agree on Wikipedia and Racing-Reference. The Zervakis disqualification is on both Wikipedia and Racing-Reference. No source gives a reason for the 1989 closing. The abandoned-site status traces to a 2012 book via Wikipedia and is not independently confirmed. A 1959 grandstand fire is reported with conflicting timing and left out.",
+    "image": "/images/ghost-tracks-wilson-speedway.jpg",
+    "alt": "A dented, rusted steel gas can with no markings sitting in packed dirt beside a weathered wooden post.",
+    "caption": "Too Big a Tank"
   },
   {
     "slug": "heidelberg-raceway",
@@ -266,7 +278,10 @@
       "https://bleacherreport.com/articles/27976-nascar-history-the-good-old-days-pennsylvania-style"
     ],
     "first": "2026-10-01",
-    "note": "Opened 1948 as a half-mile dirt oval with a quarter-mile cut into the infield; both were paved before 1967. The four top-series races were won by Lee Petty (1949, 1960), Herb Thomas (1951) and Jim Reed (1959). Lee Petty's first-win claim and the closing causes come from Wikipedia and Bleacher Report; the shopping-center detail (Raceway Plaza) is Wikipedia only. Sources disagree on whether Sara Christian's fifth place in 1949 is still the best finish by a woman in the series, so the entry leaves it out."
+    "note": "Opened 1948 as a half-mile dirt oval with a quarter-mile cut into the infield; both were paved before 1967. The four top-series races were won by Lee Petty (1949, 1960), Herb Thomas (1951) and Jim Reed (1959). Lee Petty's first-win claim and the closing causes come from Wikipedia and Bleacher Report; the shopping-center detail (Raceway Plaza) is Wikipedia only. Sources disagree on whether Sara Christian's fifth place in 1949 is still the best finish by a woman in the series, so the entry leaves it out.",
+    "image": "/images/ghost-tracks-heidelberg-raceway.jpg",
+    "alt": "A rusted padlock on a length of chain wrapped around a weathered gray gate post, tall weeds behind.",
+    "caption": "The Lease"
   },
   {
     "slug": "portland-speedway",
@@ -282,7 +297,10 @@
       "https://www.nascarhall.com/hall-of-famers/inductees/hershel-mcgriff"
     ],
     "first": "2026-09-28",
-    "note": "Began as a five-eighths-mile clay oval in 1924, paved as a half-mile in 1946; NASCAR sanctioning returned under a Western Speedways lease in 1984, and the track hosted four Craftsman Truck Series races, 1995 to 1998. The last pavement race ran July 30, 2000, before the conversion to clay for World of Outlaws sprint cars in 2000 and 2001. McGriff's five West Series wins came 1971 to 1973. The 1956 to 1957 races appear in the West Series table as combination events; the seven-race Cup count is Wikipedia's, citing Racing-Reference."
+    "note": "Began as a five-eighths-mile clay oval in 1924, paved as a half-mile in 1946; NASCAR sanctioning returned under a Western Speedways lease in 1984, and the track hosted four Craftsman Truck Series races, 1995 to 1998. The last pavement race ran July 30, 2000, before the conversion to clay for World of Outlaws sprint cars in 2000 and 2001. McGriff's five West Series wins came 1971 to 1973. The 1956 to 1957 races appear in the West Series table as combination events; the seven-race Cup count is Wikipedia's, citing Racing-Reference.",
+    "image": "/images/ghost-tracks-portland-speedway.jpg",
+    "alt": "A fallen bigleaf maple leaf at the edge of a rain puddle in wet red-brown clay under soft overcast light.",
+    "caption": "Seventy-Seven Years of Clay"
   },
   {
     "slug": "michigan-state-fairgrounds-speedway",
