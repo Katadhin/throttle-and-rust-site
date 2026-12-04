@@ -444,7 +444,10 @@
       "https://www.cottonowens.com/archives/Spartanburg_Racing.php"
     ],
     "first": "2026-09-02",
-    "note": null
+    "note": null,
+    "image": "/images/ghost-tracks-piedmont-interstate-fairgrounds.jpg",
+    "alt": "A dry open cotton boll on its stem and a plain wooden spool of white thread on the worn sill of an old brick mill window.",
+    "caption": "Where It Used to Live"
   },
   {
     "slug": "rambi-raceway",
@@ -458,7 +461,10 @@
       "https://www.shorttrackscene.com/late-model-stock-cars/yarbrough-wins-rain-shortened-finale-at-myrtle-beach/"
     ],
     "first": "2026-08-31",
-    "note": null
+    "note": null,
+    "image": "/images/ghost-tracks-rambi-raceway.jpg",
+    "alt": "A plain wooden survey stake with a strip of faded orange flagging tape, driven into scraped sandy ground beside a tuft of beach grass.",
+    "caption": "The Survey Stake"
   },
   {
     "slug": "starkey-speedway",
@@ -473,7 +479,10 @@
       "https://www.motorsportstats.com/venue/starkey-speedway/overview"
     ],
     "first": "2026-08-27",
-    "note": "spine of this entry is a single feature; see sources"
+    "note": "spine of this entry is a single feature; see sources",
+    "image": "/images/ghost-tracks-starkey-speedway.jpg",
+    "alt": "A torn scrap of faded red-and-white striped canvas caught on a rusted barbed-wire fence above green grass.",
+    "caption": "Elephants One Week"
   },
   {
     "slug": "speedway-park-jacksonville",
@@ -489,7 +498,10 @@
       "https://www.nascar.com/news-media/2021/08/28/nascar-to-celebrate-wendell-scotts-historic-race-victory-with-presentation-at-daytona/"
     ],
     "first": "2026-08-25",
-    "note": null
+    "note": null,
+    "image": "/images/ghost-tracks-speedway-park-jacksonville.jpg",
+    "alt": "An empty dark walnut trophy base with bare screw holes on top, sitting on a dusty wooden shelf in low warm light.",
+    "caption": "Went Home Without It"
   },
   {
     "slug": "metrolina-speedway",
@@ -504,7 +516,10 @@
       "https://racingnews.co/2019/11/23/dale-earnhardt-picked-up-his-first-asphalt-win-at-metrolina-speedway-track-rezoned/"
     ],
     "first": "2026-08-20",
-    "note": null
+    "note": null,
+    "image": "/images/ghost-tracks-metrolina-speedway.jpg",
+    "alt": "An old leather work boot caked with dried red clay on a worn wooden step, lit at dusk by a bare porch bulb.",
+    "caption": "Friday Night Clay"
   },
   {
     "slug": "bryar-motorsports-park",
@@ -519,7 +534,10 @@
       "https://www.acttour.com/home/2018/12/31/this-track-in-act-history-bryar-motorsports-park"
     ],
     "first": "2026-08-17",
-    "note": null
+    "note": null,
+    "image": "/images/ghost-tracks-bryar-motorsports-park.jpg",
+    "alt": "A pair of old leather motorcycle goggles with a cracked lens resting on a lichen-spotted granite stone among fallen yellow birch leaves.",
+    "caption": "Motorcycle Weekends"
   },
   {
     "slug": "southside-speedway",
