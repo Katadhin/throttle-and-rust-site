@@ -29,7 +29,10 @@
       "https://en.wikipedia.org/wiki/McCormick_Field"
     ],
     "first": "2026-11-30",
-    "note": "Sources disagree on the build year (Wikipedia 1956; Fantasy NASCAR Racin 'around 1957'), so the copy says 'a few seasons in the 1950s.' The July 12, 1958 date is from Motor Sport and the bench-racing post; Paschal over Owens by a car length is from the bench-racing post and Fantasy NASCAR Racin. The ballpark was renamed HomeTrust Park in April 2026 per Wikipedia; the copy does not name it."
+    "note": "Sources disagree on the build year (Wikipedia 1956; Fantasy NASCAR Racin 'around 1957'), so the copy says 'a few seasons in the 1950s.' The July 12, 1958 date is from Motor Sport and the bench-racing post; Paschal over Owens by a car length is from the bench-racing post and Fantasy NASCAR Racin. The ballpark was renamed HomeTrust Park in April 2026 per Wikipedia; the copy does not name it.",
+    "image": "/images/ghost-tracks-mccormick-field-raceway.jpg",
+    "alt": "An old scuffed baseball, the leather gone tan and the stitching frayed, resting in short grass where it meets packed red-brown dirt.",
+    "caption": "Where the Infield Ended"
   },
   {
     "slug": "valdosta-75-speedway",
@@ -44,7 +47,10 @@
       "https://fantasynascarracin.yolasite.com/Valdosta-75.php"
     ],
     "first": "2026-11-26",
-    "note": "The three Grand National races and their winners (Jarrett 1962, Baker 1964, Yarborough 1965, his first of 83 Cup wins) come from the NASCAR Hall of Fame; Motor Sport's database gives a half-mile dirt oval, also called I-75 Speedway, run from 1962 to about 1967. Sources disagree on when the track closed (1967 vs. 1968), and what stands on the site today was not confirmed, so neither is stated."
+    "note": "The three Grand National races and their winners (Jarrett 1962, Baker 1964, Yarborough 1965, his first of 83 Cup wins) come from the NASCAR Hall of Fame; Motor Sport's database gives a half-mile dirt oval, also called I-75 Speedway, run from 1962 to about 1967. Sources disagree on when the track closed (1967 vs. 1968), and what stands on the site today was not confirmed, so neither is stated.",
+    "image": "/images/ghost-tracks-valdosta-75-speedway.jpg",
+    "alt": "A clod of dried red clay and a pine cone on the worn tailgate of an old pickup, clay dust across the paint and a strand of Spanish moss trailing off the edge.",
+    "caption": "South Georgia Dirt"
   },
   {
     "slug": "morristown-speedway",
@@ -59,7 +65,10 @@
       "https://www.motorsportmagazine.com/database/races/1955-morristown-nascar"
     ],
     "first": "2026-11-23",
-    "note": "The five premier-series races from 1951 to 1955, the florist founder and the ice arenas come from the NASCAR Hall of Fame; Motor Sport's database confirms the Aug. 24, 1951 and July 15, 1955 races on a half-mile dirt oval. Race winners and the year the track closed were not confirmed, so neither is stated."
+    "note": "The five premier-series races from 1951 to 1955, the florist founder and the ice arenas come from the NASCAR Hall of Fame; Motor Sport's database confirms the Aug. 24, 1951 and July 15, 1955 races on a half-mile dirt oval. Race winners and the year the track closed were not confirmed, so neither is stated.",
+    "image": "/images/ghost-tracks-morristown-speedway.jpg",
+    "alt": "A single dried carnation, faded to dusty rose, its stem wrapped in florist wire, lying on a weathered gray bench plank.",
+    "caption": "The Florist's Track"
   },
   {
     "slug": "bay-meadows",
@@ -76,7 +85,10 @@
       "https://www.motorsportmagazine.com/database/races/1955-san-mateo-nascar/"
     ],
     "first": "2026-11-19",
-    "note": "NASCAR use in 1954, 1955 and 1956 comes from the Bay Meadows article; the 1955 and 1956 race dates and the one-mile dirt oval come from Motor Sport's database; Pagan's 1956 win comes from Wikipedia's season and driver pages. Jayski and Racing-Reference pages would not load, so the exact race count is not stated."
+    "note": "NASCAR use in 1954, 1955 and 1956 comes from the Bay Meadows article; the 1955 and 1956 race dates and the one-mile dirt oval come from Motor Sport's database; Pagan's 1956 win comes from Wikipedia's season and driver pages. Jayski and Racing-Reference pages would not load, so the exact race count is not stated.",
+    "image": "/images/ghost-tracks-bay-meadows.jpg",
+    "alt": "A rusted iron horseshoe hung on a nail on a weathered white wooden rail, the paint flaking to bare wood.",
+    "caption": "Before the Stock Cars"
   },
   {
     "slug": "tar-heel-speedway",
@@ -92,7 +104,10 @@
       "https://en.wikipedia.org/wiki/1963_Turkey_Day_200"
     ],
     "first": "2026-11-16",
-    "note": "Race dates, winners and Petty Enterprises ownership come from Racing-Reference, with the Thanksgiving 1962 race also on Wikipedia. Sources disagree on the surface (paved per Racing-Reference, dirt per Wikipedia's track list) and on the closing year (1967 vs 1975), so neither is stated."
+    "note": "Race dates, winners and Petty Enterprises ownership come from Racing-Reference, with the Thanksgiving 1962 race also on Wikipedia. Sources disagree on the surface (paved per Racing-Reference, dirt per Wikipedia's track list) and on the closing year (1967 vs 1975), so neither is stated.",
+    "image": "/images/ghost-tracks-tar-heel-speedway.jpg",
+    "alt": "A dented green thermos and its cup on the bench seat of an old truck, beside a folded plaid wool blanket, frost on the window behind.",
+    "caption": "Thanksgiving, 1962"
   },
   {
     "slug": "new-asheville-speedway",
@@ -106,7 +121,10 @@
       "https://www.ashevillenc.gov/news/speedway-memorial-dedicated-at-carrier-park/"
     ],
     "first": "2026-11-12",
-    "note": "Race count, winners and the 1999 final race come from Wikipedia. The City of Asheville confirms the speedway became Carrier Park after closing in the late 1990s. Not to be confused with Asheville-Weaverville Speedway, a separate track already in the register."
+    "note": "Race count, winners and the 1999 final race come from Wikipedia. The City of Asheville confirms the speedway became Carrier Park after closing in the late 1990s. Not to be confused with Asheville-Weaverville Speedway, a separate track already in the register.",
+    "image": "/images/ghost-tracks-new-asheville-speedway.jpg",
+    "alt": "A steel lug wrench, rubbed bright on the handle and rusted at the socket, lying in gravel at the edge of cracked asphalt beside blue chicory.",
+    "caption": "Left at the Apron"
   },
   {
     "slug": "shangri-la-speedway",
@@ -121,7 +139,10 @@
       "https://en.wikipedia.org/wiki/1952_NASCAR_Grand_National_Series"
     ],
     "first": "2026-11-09",
-    "note": "The race date and winner come from The Third Turn and the 1952 season record. Sources disagree on the race's length, listed as both 100 miles and 200 laps, so the entry leaves it out, along with details of the track's later years that only one source carries."
+    "note": "The race date and winner come from The Third Turn and the 1952 season record. Sources disagree on the race's length, listed as both 100 miles and 200 laps, so the entry leaves it out, along with details of the track's later years that only one source carries.",
+    "image": "/images/ghost-tracks-shangri-la-speedway.jpg",
+    "alt": "Queen Anne's lace and weeds pushing up through cracked gray asphalt across a worn strip of old white paint.",
+    "caption": "After 2005"
   },
   {
     "slug": "old-dominion-speedway",
@@ -136,7 +157,10 @@
       "https://en.wikipedia.org/wiki/Dominion_Raceway"
     ],
     "first": "2026-11-05",
-    "note": "Published winner lists for 1964 and 1965 disagree with each other, so the entry names only the 1958 winner and two later winners every list agrees on, and states no race count. Later accounts tie the track to Dominion Raceway in Thornburg, but the sources do not settle how, so the entry leaves that out."
+    "note": "Published winner lists for 1964 and 1965 disagree with each other, so the entry names only the 1958 winner and two later winners every list agrees on, and states no race count. Later accounts tie the track to Dominion Raceway in Thornburg, but the sources do not settle how, so the entry leaves that out.",
+    "image": "/images/ghost-tracks-old-dominion-speedway.jpg",
+    "alt": "A pair of worn leather work gloves draped over the top rail of a weathered split-rail fence in tall dry grass.",
+    "caption": "Somebody's Gloves"
   },
   {
     "slug": "palm-beach-speedway",
@@ -157,7 +181,10 @@
       "https://www.jayski.com/race-results/1956-nascar-grand-national-series/"
     ],
     "first": "2026-11-02",
-    "note": "Seven Grand National races (Jan 20 1952 Tim Flock; Nov 30 1952, Feb 7 1954, Feb 6 1955 and Dec 11 1955 Herb Thomas; Feb 1 1953 Lee Petty; Mar 4 1956 Billy Myers) per Wikipedia's count and Jayski season pages; only the 1952 and 1956 races are confirmed on Racing-Reference. Wikipedia's 'to December 1956' looks like a typo for Dec 1955 and is not used. Closure reason (declining attendance and revenue, county demolition in 1984) is a single local-TV source (WFLX); no source found for current use of the site. Opening 1949 and paving 1955 are Wikipedia only, so not stated."
+    "note": "Seven Grand National races (Jan 20 1952 Tim Flock; Nov 30 1952, Feb 7 1954, Feb 6 1955 and Dec 11 1955 Herb Thomas; Feb 1 1953 Lee Petty; Mar 4 1956 Billy Myers) per Wikipedia's count and Jayski season pages; only the 1952 and 1956 races are confirmed on Racing-Reference. Wikipedia's 'to December 1956' looks like a typo for Dec 1955 and is not used. Closure reason (declining attendance and revenue, county demolition in 1984) is a single local-TV source (WFLX); no source found for current use of the site. Opening 1949 and paving 1955 are Wikipedia only, so not stated.",
+    "image": "/images/ghost-tracks-palm-beach-speedway.jpg",
+    "alt": "A dry fallen palm frond and a drift of pale sand across a sun-bleached wooden bleacher plank with rusted nail heads.",
+    "caption": "Sand in the Bleachers"
   },
   {
     "slug": "cleveland-county-fairgrounds",
@@ -175,7 +202,10 @@
       "https://en.wikipedia.org/wiki/List_of_NASCAR_tracks"
     ],
     "first": "2026-10-29",
-    "note": "Five Grand National races from Racing-Reference race pages (Jul 27 1956 Speedy Thompson, Oct 23 1956 Buck Baker, May 4 1957 Fireball Roberts, Sep 21 1957 Buck Baker, May 27 1965 Ned Jarrett). Wikipedia's List of NASCAR tracks gives the years and says a quarter-mile dirt track was later built on the same spot. The Racing-Reference track summary page could not be fetched, so the count rests on the five race pages. No source found states when the track opened or closed or why racing ended, so no closure reason is given."
+    "note": "Five Grand National races from Racing-Reference race pages (Jul 27 1956 Speedy Thompson, Oct 23 1956 Buck Baker, May 4 1957 Fireball Roberts, Sep 21 1957 Buck Baker, May 27 1965 Ned Jarrett). Wikipedia's List of NASCAR tracks gives the years and says a quarter-mile dirt track was later built on the same spot. The Racing-Reference track summary page could not be fetched, so the count rests on the five race pages. No source found states when the track opened or closed or why racing ended, so no closure reason is given.",
+    "image": "/images/ghost-tracks-cleveland-county-fairgrounds.jpg",
+    "alt": "A plain brown paper sack of roasted peanuts, a few shells scattered, sitting on top of a weathered wooden fence post.",
+    "caption": "Fair Week"
   },
   {
     "slug": "hamburg-speedway",
