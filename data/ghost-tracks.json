@@ -1,5 +1,93 @@
 [
   {
+    "slug": "reading-fairgrounds",
+    "name": "Reading Fairgrounds",
+    "place": "Reading, Pennsylvania",
+    "state": "PA",
+    "era": "Two Cup races, 1958–1959",
+    "body": "Junior Johnson raced NASCAR's top series at the Reading Fairgrounds twice, in June 1958 and April 1959, and won both, the second by four laps. The half-mile dirt track had been running since 1924, and it closed in 1979 to make way for the Fairgrounds Square Mall. The mall closed in 2018 and most of it came down in 2020, so now even the thing that replaced the track is gone. Who in Berks County still has a program from the old fairgrounds?",
+    "sources": [
+      "https://www.racing-reference.info/race-results/1958-24/W",
+      "https://www.racing-reference.info/race-results/1959-11/W",
+      "https://www.jayski.com/race-results/1958-nascar-grand-national-series/100-miles-at-reading-fairgrounds/",
+      "https://www.jayski.com/race-results/1959-nascar-grand-national-series/100-miles-at-reading-fairgrounds/",
+      "https://www.motorsportmagazine.com/database/circuits/reading",
+      "https://fantasynascarracin.yolasite.com/Reading-Fairgrounds.php",
+      "https://en.wikipedia.org/wiki/Fairgrounds_Square_Mall"
+    ],
+    "first": "2026-12-21",
+    "note": "The track and the mall that replaced it sat just north of the Reading city line, in Muhlenberg Township; \"Reading\" is the name the track raced under. The 1924 opening date comes from Motor Sport and Fantasy NASCAR Racin, not a primary source. Mall demolition began in March 2020 and took about 80 percent of the building; some stores stayed open."
+  },
+  {
+    "slug": "tennessee-carolina-speedway",
+    "name": "Tennessee-Carolina Speedway",
+    "place": "Newport, Tennessee",
+    "state": "TN",
+    "era": "Two Cup races, 1956–1957",
+    "body": "Tennessee's first Cup race wasn't at Bristol or Nashville. It was on fairgrounds dirt in Newport on October 7, 1956, nearly five years before Bristol opened, and Fireball Roberts started 14th, got by Buck Baker and won it. He won again when the series came back in June 1957, the track closed in 1967, and turns one and two belong to the woods now. Who in East Tennessee has a story from that hillside grandstand?",
+    "sources": [
+      "https://www.racing-reference.info/race-results/1956-51/W/",
+      "https://www.racing-reference.info/race-results/1957-23/W",
+      "https://www.jayski.com/race-results/1956-nascar-grand-national-series/100-miles-at-tennessee-carolina-speedway/",
+      "https://porschecarshistory.com/wp-content/old/biblio6/92/A_History_of_East_Tennessee_Auto_Racing.pdf",
+      "https://www.newportplaintalk.com/sports/article_93a13f68-d7ec-11ee-a39e-27c2990bd72c.html",
+      "https://en.wikipedia.org/wiki/List_of_NASCAR_tracks",
+      "https://en.wikipedia.org/wiki/Bristol_Motor_Speedway"
+    ],
+    "first": "2026-12-17",
+    "note": "Racing-Reference lists this track as Newport Speedway; Jayski and ESPN call it Tennessee-Carolina Speedway, its later name. It is not the paved Newport Speedway north of town, which is a separate and newer track. \"First Cup race in Tennessee\" is stated by A History of East Tennessee Auto Racing and the Newport Plain Talk. The same history ties the closing to a dispute among the promoter, the fairgrounds board and a neighboring property owner, a detail left out of the copy."
+  },
+  {
+    "slug": "princess-anne-speedway",
+    "name": "Princess Anne Speedway",
+    "place": "Norfolk, Virginia",
+    "state": "VA",
+    "era": "One Cup race, August 1953",
+    "body": "Princess Anne Speedway was a half-mile dirt track in Tidewater Virginia, and NASCAR's top series raced there exactly once. On August 23, 1953, Curtis Turner started on the pole and led the first 42 laps before he crashed out, and Herb Thomas led the last 158 in his Hudson to win, with Fonty Flock and Lee Petty behind him. The track is long gone, and the Janaf shopping center sits where it ran. Which ghost track do you wish you'd seen run?",
+    "sources": [
+      "https://www.racing-reference.info/race-results/1953-28/W",
+      "https://www.jayski.com/race-results/1953-nascar-grand-national-series/100-miles-at-princess-anne-speedway/",
+      "https://www.espn.com/racing/results/_/year/1953",
+      "https://motorsportmagazine.com/database/circuits/princess-anne-speedway",
+      "https://fantasynascarracin.yolasite.com/Princess-Anne-Speedway.php"
+    ],
+    "first": "2026-12-14",
+    "note": "Race details (date, 0.5-mile dirt, Turner on pole leading laps 1-42 before a crash, Thomas leading laps 43-200, Fonty Flock second, Lee Petty third) are from Racing-Reference, matched by Jayski and ESPN. Sources place the track differently: Racing-Reference and Fantasy NASCAR Racin say Virginia Beach, Motor Sport says Norfolk, so the copy says Tidewater Virginia. Motor Sport dates the track 1951-1956 and puts the Janaf shopping mall on the site; Fantasy NASCAR Racin agrees on Janaf and ties the closing to IRS problems, a single-source detail left out here."
+  },
+  {
+    "slug": "titusville-cocoa-speedway",
+    "name": "Titusville-Cocoa Speedway",
+    "place": "Titusville, Florida",
+    "state": "FL",
+    "era": "One Cup race, December 1956",
+    "body": "Titusville-Cocoa Speedway was a 1.6-mile road course laid out on the runways of the Titusville-Cocoa Airport in Florida. NASCAR's top series raced there exactly once, on December 30, 1956, and Pete DePaolo's Fords swept the top four: Fireball Roberts, Curtis Turner, Marvin Panch and Ralph Moody. The Cup cars never came back, and the field is Space Coast Regional Airport today. Seventy years ago this month, a Florida airfield was a Cup track for a day.",
+    "sources": [
+      "https://www.racing-reference.info/race-results/1957_Indian_River_Gold_Cup_100/W",
+      "https://www.motorsportmagazine.com/database/circuits/titusville",
+      "https://www.jayski.com/race-results/1957-nascar-grand-national-series/90-miles-at-titusville-cocoa-speedway/",
+      "https://fantasynascarracin.yolasite.com/Titusville-Cocoa-Speedway.php",
+      "https://www.espn.com/racing/nascar/cup/story/_/id/10172235/nascar-christmas-oh-yeah"
+    ],
+    "first": "2026-12-10",
+    "note": "Counted in the 1957 season. Date, 1.6-mile length and the DePaolo top four are from Racing-Reference; Motor Sport confirms the date, the airport runways and a DePaolo 1-2-3-4 led by Roberts, and names Space Coast Regional Airport as the site today. Motor Sport also records a separate 2.7-mile road race on the airport on July 20, 1958, so the copy says only that the Cup cars never came back."
+  },
+  {
+    "slug": "norwood-arena",
+    "name": "Norwood Arena",
+    "place": "Norwood, Massachusetts",
+    "state": "MA",
+    "era": "One Cup race, June 1961",
+    "body": "Norwood Arena was a quarter-mile paved oval in Norwood, Massachusetts, built in 1948 with dog racing in mind. NASCAR's top series came exactly once: on June 17, 1961, Emanuel Zervakis beat Rex White by a quarter lap in the Yankee 500, then survived White's protest to keep the win. Local stock cars ran there until the track closed in 1972. One Cup race, one protest, one ghost worth remembering.",
+    "sources": [
+      "https://www.racing-reference.info/race-results/1961_Yankee_500/W",
+      "https://en.wikipedia.org/wiki/Norwood_Arena_Speedway",
+      "https://www.motorsportmagazine.com/database/circuits/norwood",
+      "https://fantasynascarracin.yolasite.com/Norwood-Arena.php"
+    ],
+    "first": "2026-12-07",
+    "note": "The June 17, 1961 race date is from Racing-Reference alone. The quarter-lap margin is in Racing-Reference and Fantasy NASCAR Racin; the protest is in Fantasy NASCAR Racin and Motor Sport. Racing-Reference and Motor Sport give a paved surface; Wikipedia gives none. The 1948 opening and 1972 closing agree across all sources, but none says why the track closed or what stands on the site now, so the copy says neither."
+  },
+  {
     "slug": "golden-gate-speedway",
     "name": "Golden Gate Speedway",
     "place": "Tampa, Florida",
